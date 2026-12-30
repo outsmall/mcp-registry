@@ -1,0 +1,17 @@
+name: xiaochu-gpsr
+type: remote
+meta:
+  category: productivity
+  tags:
+    - remote
+    - compliance
+    - gpsr
+    - product-safety
+    - ecommerce
+about:
+  title: Free EU Product Compliance Check
+  description: Precheck EU product listings and labels for GPSR gaps, find official legal sources and historical Safety Gate alerts.
+  icon: https://xiaochucompliance.com/assets/xc-favicon.svg
+remote:
+  transport_type: streamable-http
+  url: https://xiaochucompliance.com/mcp/combined
